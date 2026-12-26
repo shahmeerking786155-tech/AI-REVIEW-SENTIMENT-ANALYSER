@@ -1,0 +1,31 @@
+review,sentiment
+"This movie was wonderful, emotional, and beautifully acted.",Positive
+"I loved every minute of this excellent film.",Positive
+"Fantastic story with brilliant performances.",Positive
+"An enjoyable movie that I would watch again.",Positive
+"The characters were warm and the ending was satisfying.",Positive
+"Great direction and a very entertaining experience.",Positive
+"One of the best films I have seen this year.",Positive
+"Beautiful cinematography and a touching story.",Positive
+"The product works perfectly and arrived in excellent condition.",Positive
+"Very happy with this purchase. Great quality.",Positive
+"This was a terrible movie and a complete waste of time.",Negative
+"I hated the story and the acting was awful.",Negative
+"Very boring film with weak characters.",Negative
+"Disappointing from beginning to end.",Negative
+"The plot made no sense and the dialogue was poor.",Negative
+"An unpleasant experience. I would not recommend it.",Negative
+"Poor quality and it stopped working after one day.",Negative
+"Very bad service and an unhelpful support team.",Negative
+"The film was not good and I regret watching it.",Negative
+"Awful direction and a predictable story.",Negative
+"The movie was okay, nothing special.",Neutral
+"It was an average film with some good moments.",Neutral
+"The story was neither exciting nor terrible.",Neutral
+"An ordinary experience that I will probably forget.",Neutral
+"The acting was acceptable but the pacing was slow.",Neutral
+"It has a few interesting scenes, but overall it is average.",Neutral
+"The product is fine for the price.",Neutral
+"Delivery was on time and the item was as described.",Neutral
+"Some parts were good while others were disappointing.",Neutral
+"It was a decent movie, but not one of my favorites.",Neutral
